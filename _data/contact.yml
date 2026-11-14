@@ -8,6 +8,10 @@
   label: twitter
   url: "https://x.com/keremsahin2210"
 
+- type: google-scholar
+  icon: "fa-brands fa-google-scholar"
+  url: "https://scholar.google.com/citations?user=EwYgWF4AAAAJ&hl=tr"
+
 - type: email
   icon: "fas fa-envelope"
   noblank: true # open link in current tab

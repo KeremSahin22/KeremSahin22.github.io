@@ -3,19 +3,24 @@ peer_reviewed:
     authors: "Kerem Şahin, Sheridan Feucht, Adam Belfki, Jannik Brinkmann, Aaron Mueller, David Bau, Chris Wendler"
     venue: "EMNLP 2026 (Main Conference)"
     year: 2026
-    pdf: "https://arxiv.org/pdf/2511.05743"
+    url: "https://aclanthology.org/2026.emnlp-main.2286/"
 
   - title: "Token Entanglement in Subliminal Learning"
     authors: "Amir Zur, Zhuofan Ying, Alexander Russell Loftus, Kerem Şahin, Steven Yu, Lucia Quirke, Tamar Rott Shaham, Natalie Shapira, Hadas Orgad, David Bau"
     venue: "Mechanistic Interpretability Workshop at NeurIPS"
     year: 2025
-    pdf: "https://openreview.net/pdf?id=auKgpBRzIW"
+    url: "https://openreview.net/forum?id=auKgpBRzIW"
     
   - title: "Analyzing Bug Life Cycles to Derive Practical Insights"
     authors: "Çağrı Eren, Kerem Şahin, and Eray Tüzün"
     venue: "Evaluation and Assessment in Software Engineering"
     year: 2023
-    pdf: "https://dl.acm.org/doi/pdf/10.1145/3593434.3593504"
+    url: "https://dl.acm.org/doi/10.1145/3593434.3593504"
 
-preprints: []
+preprints:
+  - title: "Interventional Training Reduces Causal Bypass in In-Context Introspection"
+    authors: "Zilu Tang, Jongin Kim, Kerem Sahin, David Atkinson, Aaron Mueller, Derry Wijaya"
+    venue: "arXiv preprint"
+    year: 2026
+    url: "https://arxiv.org/abs/2610.38911"
 
