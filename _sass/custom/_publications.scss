@@ -201,6 +201,41 @@
   }
 }
 
+.pub-venue:has(.pub-award) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+}
+
+.pub-award {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--sig-3) 45%, transparent);
+  background: color-mix(in srgb, var(--sig-3) 14%, transparent);
+  color: var(--sig-3);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+
+  i {
+    font-size: 0.7rem;
+  }
+}
+
+.pub-title-award {
+  margin-left: 0.5rem;
+  font-size: 0.8em;
+  color: var(--sig-3);
+  vertical-align: 0.05em;
+}
+
 .pub-abstract {
   margin: 0.9rem 0 0;
   font-size: 0.9rem;
