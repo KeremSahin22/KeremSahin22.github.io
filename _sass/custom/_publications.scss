@@ -214,9 +214,9 @@
   gap: 0.4rem;
   padding: 0.2rem 0.6rem;
   border-radius: 999px;
-  border: 1px solid color-mix(in srgb, var(--sig-3) 45%, transparent);
-  background: color-mix(in srgb, var(--sig-3) 14%, transparent);
-  color: var(--sig-3);
+  border: 1px solid color-mix(in srgb, var(--gold) 55%, transparent);
+  background: color-mix(in srgb, var(--gold) 16%, transparent);
+  color: var(--gold-ink);
   font-family: var(--font-mono);
   font-size: 0.66rem;
   font-weight: 600;
@@ -226,13 +226,14 @@
 
   i {
     font-size: 0.7rem;
+    color: var(--gold);
   }
 }
 
 .pub-title-award {
-  margin-left: 0.5rem;
+  margin-left: 0.15rem;
   font-size: 0.8em;
-  color: var(--sig-3);
+  color: var(--gold);
   vertical-align: 0.05em;
 }
 
